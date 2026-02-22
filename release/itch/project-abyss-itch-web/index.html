@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ProjectAbyss</title>
+    <script type="module" crossorigin src="./assets/index-C21qAkUW.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DWoin7ic.css">
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="renderCanvas"></canvas>
+      <div id="hudRoot">
+        <section class="panel">
+          <h1>Project Abyss Prototype</h1>
+          <p id="runtimeInfo"></p>
+          <p id="floorInfo"></p>
+          <p id="roomInfo"></p>
+          <p id="weaponInfo"></p>
+        </section>
+
+        <section class="panel">
+          <p class="label">HP</p>
+          <div class="bar">
+            <div id="hpFill" class="barFill hp"></div>
+          </div>
+          <p id="hpLabel" class="value"></p>
+
+          <p class="label">Stamina</p>
+          <div class="bar">
+            <div id="staminaFill" class="barFill stamina"></div>
+          </div>
+          <p id="staminaLabel" class="value"></p>
+        </section>
+
+        <section class="panel">
+          <p class="label">Cooldowns</p>
+          <p id="cooldowns"></p>
+          <p class="label">Buffs</p>
+          <ul id="buffList"></ul>
+        </section>
+
+        <section class="panel">
+          <p class="label">AI Evolution Log</p>
+          <ul id="aiLog"></ul>
+        </section>
+      </div>
+
+      <canvas id="minimap" width="220" height="220"></canvas>
+      <div id="crosshair"></div>
+      <div id="hitMarker"></div>
+      <div id="prompt"></div>
+      <div id="statusOverlay"></div>
+      <div id="damageLayer"></div>
+    </div>
+  </body>
+</html>
